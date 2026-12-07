@@ -1,0 +1,4 @@
+telethon==1.46.0
+python-dotenv==1.2.4
+gspread==6.2.1
+qrcode==8.2

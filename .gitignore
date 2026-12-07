@@ -1,0 +1,32 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+secrets/
+
+# Telegram session files (contain auth keys)
+*.session
+*.session-journal
+
+# Databases and backups
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.bak
+*.backup
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
